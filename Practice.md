@@ -20,7 +20,11 @@ for columns
 
 
 
-to insert image
+to create an image
+![this is for users profile](https://user-images.githubusercontent.com/116069391/196397302-191c87f7-21d4-4238-a78a-b4e4a2d56712.png)
+
+how to create a link
+
 
 
 
