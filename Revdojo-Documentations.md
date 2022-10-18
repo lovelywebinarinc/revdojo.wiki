@@ -9,3 +9,7 @@ This will display the product features and functionalities and start learning by
 Courses and modules may be based on what was assigned to you and/or assigned by you.
 
 2. Homepage Overview
+
+## Create Profile
+
+
