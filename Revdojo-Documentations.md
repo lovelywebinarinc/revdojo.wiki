@@ -1,5 +1,6 @@
 # Get started
 ## Quick Start
+### What is revdojo
 Learning Management System Portal
 This system presents methods of sales training in the car dealership. The user will benefit from improved performance and staff training that will offer them an edge over competitors. Through the learning portal, the user can get a lot of knowledge that includes various training videos and modules with quizzes that must be passed before qualifying for the certificate.
 1. User’s Homepage 
