@@ -20,11 +20,8 @@ for columns
 
 
 
+to insert image
 
-
-
-
-| col1 text1 | |col1 text2 | |col1 text3 | 
 
 
 
