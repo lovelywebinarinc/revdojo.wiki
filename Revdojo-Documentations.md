@@ -10,6 +10,6 @@ Courses and modules may be based on what was assigned to you and/or assigned by 
 
 2. Homepage Overview
 
-## Create Profile
+[## Create Profile](https://github.com/lovelywebinarinc/revdojo/wiki/Revdojo-Documentations#create-profile)
 
 
